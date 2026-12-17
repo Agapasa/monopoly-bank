@@ -1,0 +1,24 @@
+name: monopoly_nfc_qr_bank
+description: Электронный банковский терминал и карты игроков для Монополии (iOS / Android, NFC + QR).
+publish_to: "none"
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  nfc_manager: ^3.5.0
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

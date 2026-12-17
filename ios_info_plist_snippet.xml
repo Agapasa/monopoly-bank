@@ -1,0 +1,6 @@
+<!-- Добавьте эти ключи в ios/Runner/Info.plist внутри <dict> -->
+<!-- Также в Xcode включите Signing & Capabilities -> Near Field Communication Tag Reading -->
+<key>NFCReaderUsageDescription</key>
+<string>Приложите карту игрока для чтения и обновления баланса в Монополии</string>
+<key>NSCameraUsageDescription</key>
+<string>Камера используется для сканирования QR-карт игроков и QR-чеков</string>
